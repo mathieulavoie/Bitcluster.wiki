@@ -8,7 +8,7 @@
   * https://docs.mongodb.com/manual/reference/program/mongod/
 
 1. Download BitCluster exported database
-  * [magnet:?xt=urn:btih:6654FEEF6D7B4BCDC8DD1CCB89F0403108939BDF](magnet:?xt=urn:btih:6654FEEF6D7B4BCDC8DD1CCB89F0403108939BDF)
+  * [http://www.bit-cluster.com/](http://www.bit-cluster.com/)
 	
 1. Restore the BitCluster exported database using mongorestore utility in the database named `bitcoin`
   * https://docs.mongodb.com/manual/reference/program/mongorestore/
